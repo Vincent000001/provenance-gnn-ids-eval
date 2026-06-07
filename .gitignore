@@ -1,0 +1,42 @@
+# ---- data (never commit DARPA TC data) ----
+data/
+*.bin
+*.csv
+*.txt.gz
+*.tar
+*.tar.gz
+darpa*/
+Transparent-Computing/
+
+# ---- trained models / large artifacts ----
+*.pt
+*.pth
+*.ckpt
+*.model
+*.npy
+*.npz
+*.pkl
+models/
+checkpoints/
+
+# ---- secrets / local config (never commit) ----
+.env
+*.pem
+*.key
+id_rsa*
+**/secrets*
+**/credentials*
+*_password*
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# ---- os / editor ----
+.DS_Store
+.idea/
+.vscode/
+*.swp
