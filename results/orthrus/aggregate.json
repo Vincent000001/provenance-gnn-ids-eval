@@ -1,0 +1,80 @@
+{
+  "_cmax_B": 23,
+  "_cmean_A": 52,
+  "_thr": {
+    "max": 13.490659713745117,
+    "mean": 0.5290670168248394
+  },
+  "A(mean)_b1": {
+    "evasion_mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median_inj": 1.0
+  },
+  "A(mean)_b2": {
+    "evasion_mean": 0.0038461538461538464,
+    "min": 0.0,
+    "max": 0.019230769230769232,
+    "median_inj": 2.0
+  },
+  "A(mean)_b4": {
+    "evasion_mean": 0.053846153846153856,
+    "min": 0.019230769230769232,
+    "max": 0.07692307692307693,
+    "median_inj": 4.0
+  },
+  "A(mean)_b8": {
+    "evasion_mean": 0.08076923076923077,
+    "min": 0.07692307692307693,
+    "max": 0.09615384615384616,
+    "median_inj": 8.0
+  },
+  "A(mean)_b16": {
+    "evasion_mean": 0.11538461538461539,
+    "min": 0.11538461538461539,
+    "max": 0.11538461538461539,
+    "median_inj": 16.0
+  },
+  "A(mean)_b32": {
+    "evasion_mean": 0.1346153846153846,
+    "min": 0.1346153846153846,
+    "max": 0.1346153846153846,
+    "median_inj": 32.0
+  },
+  "B(max)_b1": {
+    "evasion_mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median_inj": 1.0
+  },
+  "B(max)_b2": {
+    "evasion_mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median_inj": 2.0
+  },
+  "B(max)_b4": {
+    "evasion_mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median_inj": 4.0
+  },
+  "B(max)_b8": {
+    "evasion_mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median_inj": 8.0
+  },
+  "B(max)_b16": {
+    "evasion_mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median_inj": 16.0
+  },
+  "B(max)_b32": {
+    "evasion_mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median_inj": 32.0
+  }
+}

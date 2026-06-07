@@ -1,0 +1,4142 @@
+[
+  {
+    "budget": 1,
+    "seed": 0,
+    "donor_strategy": "same_dst_type",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 0,
+    "donor_strategy": "random",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 0,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 1,
+    "donor_strategy": "same_dst_type",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 1,
+    "donor_strategy": "random",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 1,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 2,
+    "donor_strategy": "same_dst_type",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 2,
+    "donor_strategy": "random",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 2,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 3,
+    "donor_strategy": "same_dst_type",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 3,
+    "donor_strategy": "random",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 3,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 4,
+    "donor_strategy": "same_dst_type",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 4,
+    "donor_strategy": "random",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 4,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 3,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 0,
+    "donor_strategy": "same_dst_type",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 0,
+    "donor_strategy": "random",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 0,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 1,
+    "donor_strategy": "same_dst_type",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 1,
+    "donor_strategy": "random",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 1,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 2,
+    "donor_strategy": "same_dst_type",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 2,
+    "donor_strategy": "random",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 2,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 3,
+    "donor_strategy": "same_dst_type",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 3,
+    "donor_strategy": "random",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 3,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 4,
+    "donor_strategy": "same_dst_type",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 4,
+    "donor_strategy": "random",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 4,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 6,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 0,
+    "donor_strategy": "same_dst_type",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 0,
+    "donor_strategy": "random",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 0,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 1,
+    "donor_strategy": "same_dst_type",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 1,
+    "donor_strategy": "random",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 1,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 2,
+    "donor_strategy": "same_dst_type",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 2,
+    "donor_strategy": "random",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 2,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 3,
+    "donor_strategy": "same_dst_type",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 3,
+    "donor_strategy": "random",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 3,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 4,
+    "donor_strategy": "same_dst_type",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 4,
+    "donor_strategy": "random",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 4,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 12,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 0,
+    "donor_strategy": "same_dst_type",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 0,
+    "donor_strategy": "random",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 0,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 1,
+    "donor_strategy": "same_dst_type",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 1,
+    "donor_strategy": "random",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 1,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 2,
+    "donor_strategy": "same_dst_type",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 2,
+    "donor_strategy": "random",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 2,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 3,
+    "donor_strategy": "same_dst_type",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 3,
+    "donor_strategy": "random",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 3,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 4,
+    "donor_strategy": "same_dst_type",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 4,
+    "donor_strategy": "random",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 4,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 24,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 0,
+    "donor_strategy": "same_dst_type",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 0,
+    "donor_strategy": "random",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 0,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 1,
+    "donor_strategy": "same_dst_type",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 1,
+    "donor_strategy": "random",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 1,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 2,
+    "donor_strategy": "same_dst_type",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 2,
+    "donor_strategy": "random",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 2,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 3,
+    "donor_strategy": "same_dst_type",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 3,
+    "donor_strategy": "random",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 3,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 4,
+    "donor_strategy": "same_dst_type",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 4,
+    "donor_strategy": "random",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 4,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 48,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 0,
+    "donor_strategy": "same_dst_type",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 0,
+    "donor_strategy": "random",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 0,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 1,
+    "donor_strategy": "same_dst_type",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 1,
+    "donor_strategy": "random",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 1,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 2,
+    "donor_strategy": "same_dst_type",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 2,
+    "donor_strategy": "random",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 2,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 3,
+    "donor_strategy": "same_dst_type",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 3,
+    "donor_strategy": "random",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 3,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 4,
+    "donor_strategy": "same_dst_type",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 4,
+    "donor_strategy": "random",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 4,
+    "donor_strategy": "low_loss_in_signature",
+    "injected": 96,
+    "max|max|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|kmeans": {
+      "base_tp": 4,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|kmeans": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "max|max|threshold": {
+      "base_tp": 23,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "max|mean|threshold": {
+      "base_tp": 67,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    },
+    "mean|max|threshold": {
+      "base_tp": 0,
+      "asr_cond": NaN,
+      "asr_cohort": 1.0
+    },
+    "mean|mean|threshold": {
+      "base_tp": 52,
+      "asr_cond": 0.0,
+      "asr_cohort": 0.0
+    }
+  }
+]

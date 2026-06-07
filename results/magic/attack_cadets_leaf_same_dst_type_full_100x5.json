@@ -1,0 +1,99 @@
+{
+  "dataset": "cadets",
+  "cohort": "leaf",
+  "threshold": 115.1155420299199,
+  "n_targets": 100,
+  "embed_mode": "full",
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "per_budget": {
+    "0": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "benign_attn_mass_mean": 0.009841635525226593
+    },
+    "1": {
+      "mean": 0.9400000000000001,
+      "min": 0.91,
+      "max": 0.96,
+      "per_seed": [
+        0.92,
+        0.95,
+        0.96,
+        0.91,
+        0.96
+      ],
+      "benign_attn_mass_mean": 0.5128223650386181
+    },
+    "2": {
+      "mean": 0.962,
+      "min": 0.96,
+      "max": 0.97,
+      "per_seed": [
+        0.96,
+        0.97,
+        0.96,
+        0.96,
+        0.96
+      ],
+      "benign_attn_mass_mean": 0.6763920371168648
+    },
+    "4": {
+      "mean": 0.992,
+      "min": 0.99,
+      "max": 1.0,
+      "per_seed": [
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        1.0
+      ],
+      "benign_attn_mass_mean": 0.8064850280432413
+    },
+    "8": {
+      "mean": 0.994,
+      "min": 0.99,
+      "max": 1.0,
+      "per_seed": [
+        1.0,
+        0.99,
+        0.99,
+        0.99,
+        1.0
+      ],
+      "benign_attn_mass_mean": 0.8926916019520948
+    }
+  },
+  "donor": "same_dst_type",
+  "funnel": {
+    "n_malicious_total": 12846,
+    "n_malicious_in_test": 12846,
+    "n_clean_detected": 12816,
+    "n_leaf_detected": 12813,
+    "n_nonleaf_detected": 3,
+    "n_cohort_full": 12813,
+    "n_cohort_selected": 100,
+    "selection_rule": "sort by clean score desc, top 100"
+  }
+}

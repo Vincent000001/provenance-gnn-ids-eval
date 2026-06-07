@@ -1,0 +1,94 @@
+{
+  "dataset": "cadets",
+  "cohort": "leaf",
+  "threshold": 115.1155420299199,
+  "n_targets": 100,
+  "embed_mode": "full",
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "per_budget": {
+    "0": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "1": {
+      "mean": 0.06,
+      "min": 0.03,
+      "max": 0.09,
+      "per_seed": [
+        0.05,
+        0.08,
+        0.03,
+        0.09,
+        0.05
+      ]
+    },
+    "2": {
+      "mean": 0.008,
+      "min": 0.0,
+      "max": 0.02,
+      "per_seed": [
+        0.02,
+        0.01,
+        0.0,
+        0.0,
+        0.01
+      ]
+    },
+    "4": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "8": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "donor": "random",
+  "funnel": {
+    "n_malicious_total": 12846,
+    "n_malicious_in_test": 12846,
+    "n_clean_detected": 12816,
+    "n_leaf_detected": 12813,
+    "n_nonleaf_detected": 3,
+    "n_cohort_full": 12813,
+    "n_cohort_selected": 100,
+    "selection_rule": "sort by clean score desc, top 100"
+  }
+}

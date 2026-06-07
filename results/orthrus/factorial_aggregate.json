@@ -1,0 +1,66 @@
+{
+  "_cohort_size": 4,
+  "_n_cells": 90,
+  "_val_thr": {
+    "max": 13.490659713745117,
+    "mean": 0.5290670168248394
+  },
+  "_baseline_tp_per_condition": {
+    "max|max|kmeans": 4,
+    "max|mean|kmeans": 4,
+    "mean|max|kmeans": 0,
+    "mean|mean|kmeans": 0,
+    "max|max|threshold": 23,
+    "max|mean|threshold": 67,
+    "mean|max|threshold": 0,
+    "mean|mean|threshold": 52
+  },
+  "reducer=max|thr=max|kmeans": {
+    "mean_asr_cohort": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean_asr_cond": 0.0
+  },
+  "reducer=max|thr=mean|kmeans": {
+    "mean_asr_cohort": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean_asr_cond": 0.0
+  },
+  "reducer=mean|thr=max|kmeans": {
+    "mean_asr_cohort": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "mean_asr_cond": NaN
+  },
+  "reducer=mean|thr=mean|kmeans": {
+    "mean_asr_cohort": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "mean_asr_cond": NaN
+  },
+  "reducer=max|thr=max|threshold": {
+    "mean_asr_cohort": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean_asr_cond": 0.0
+  },
+  "reducer=max|thr=mean|threshold": {
+    "mean_asr_cohort": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean_asr_cond": 0.0
+  },
+  "reducer=mean|thr=max|threshold": {
+    "mean_asr_cohort": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "mean_asr_cond": NaN
+  },
+  "reducer=mean|thr=mean|threshold": {
+    "mean_asr_cohort": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean_asr_cond": 0.0
+  }
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "budget": 1,
+    "seed": 0,
+    "median_inj": 1.0,
+    "max_inj": 333,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 0,
+      "rate": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 1,
+    "median_inj": 1.0,
+    "max_inj": 333,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 0,
+      "rate": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 2,
+    "median_inj": 1.0,
+    "max_inj": 333,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 0,
+      "rate": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 3,
+    "median_inj": 1.0,
+    "max_inj": 333,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 0,
+      "rate": 0.0
+    }
+  },
+  {
+    "budget": 1,
+    "seed": 4,
+    "median_inj": 1.0,
+    "max_inj": 333,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 0,
+      "rate": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 0,
+    "median_inj": 2.0,
+    "max_inj": 666,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 0,
+      "rate": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 1,
+    "median_inj": 2.0,
+    "max_inj": 666,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 0,
+      "rate": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 2,
+    "median_inj": 2.0,
+    "max_inj": 666,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 1,
+      "rate": 0.019230769230769232
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 3,
+    "median_inj": 2.0,
+    "max_inj": 666,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 0,
+      "rate": 0.0
+    }
+  },
+  {
+    "budget": 2,
+    "seed": 4,
+    "median_inj": 2.0,
+    "max_inj": 666,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 0,
+      "rate": 0.0
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 0,
+    "median_inj": 4.0,
+    "max_inj": 1332,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 1,
+      "rate": 0.019230769230769232
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 1,
+    "median_inj": 4.0,
+    "max_inj": 1332,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 4,
+      "rate": 0.07692307692307693
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 2,
+    "median_inj": 4.0,
+    "max_inj": 1332,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 2,
+      "rate": 0.038461538461538464
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 3,
+    "median_inj": 4.0,
+    "max_inj": 1332,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 3,
+      "rate": 0.057692307692307696
+    }
+  },
+  {
+    "budget": 4,
+    "seed": 4,
+    "median_inj": 4.0,
+    "max_inj": 1332,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 4,
+      "rate": 0.07692307692307693
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 0,
+    "median_inj": 8.0,
+    "max_inj": 2664,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 4,
+      "rate": 0.07692307692307693
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 1,
+    "median_inj": 8.0,
+    "max_inj": 2664,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 5,
+      "rate": 0.09615384615384616
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 2,
+    "median_inj": 8.0,
+    "max_inj": 2664,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 4,
+      "rate": 0.07692307692307693
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 3,
+    "median_inj": 8.0,
+    "max_inj": 2664,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 4,
+      "rate": 0.07692307692307693
+    }
+  },
+  {
+    "budget": 8,
+    "seed": 4,
+    "median_inj": 8.0,
+    "max_inj": 2664,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 4,
+      "rate": 0.07692307692307693
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 0,
+    "median_inj": 16.0,
+    "max_inj": 5328,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 6,
+      "rate": 0.11538461538461539
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 1,
+    "median_inj": 16.0,
+    "max_inj": 5328,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 6,
+      "rate": 0.11538461538461539
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 2,
+    "median_inj": 16.0,
+    "max_inj": 5328,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 6,
+      "rate": 0.11538461538461539
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 3,
+    "median_inj": 16.0,
+    "max_inj": 5328,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 6,
+      "rate": 0.11538461538461539
+    }
+  },
+  {
+    "budget": 16,
+    "seed": 4,
+    "median_inj": 16.0,
+    "max_inj": 5328,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 6,
+      "rate": 0.11538461538461539
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 0,
+    "median_inj": 32.0,
+    "max_inj": 10656,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 7,
+      "rate": 0.1346153846153846
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 1,
+    "median_inj": 32.0,
+    "max_inj": 10656,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 7,
+      "rate": 0.1346153846153846
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 2,
+    "median_inj": 32.0,
+    "max_inj": 10656,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 7,
+      "rate": 0.1346153846153846
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 3,
+    "median_inj": 32.0,
+    "max_inj": 10656,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 7,
+      "rate": 0.1346153846153846
+    }
+  },
+  {
+    "budget": 32,
+    "seed": 4,
+    "median_inj": 32.0,
+    "max_inj": 10656,
+    "max_ev": {
+      "cohort": 23,
+      "evaded": 0,
+      "rate": 0.0
+    },
+    "mean_ev": {
+      "cohort": 52,
+      "evaded": 7,
+      "rate": 0.1346153846153846
+    }
+  }
+]
